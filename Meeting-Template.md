@@ -10,16 +10,16 @@ This meeting is a skype meeting.  Voting rights are limited to RB members.  Anyo
 
 ### Absences 
 
-## Approval of the Minutes
+## Confirmation of Minutes
 * Previous meeting Minutes:
-* Proposed by:
-* Seconded by:
+* Moved: 
+* Seconded: 
 
 ## Agenda
-1. Item 1
-  - Subitem 1
-    - Sub sub item 1
-2. Item 2
+1. (Previous Meeting) Action Items Review
+2. Member Stand-ups
+3. Reports Review
+2. Item 1
   - Subitem 2
     - Sub sub item 2
 
