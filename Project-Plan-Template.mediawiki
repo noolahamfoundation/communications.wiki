@@ -12,7 +12,6 @@
 === Main Stakeholders ===
 === Alignment with NF Objectives/Strategy * ===
 === Roles and Responsibilities * ===
-=== நடிபங்குகளும் பொறுப்புக்களும் * ===
 {| border="1" cellpadding="5" cellspacing="0" width="100%"
 |-
 | style="background:silver;" width="33%" | நடிபங்கு/Role
