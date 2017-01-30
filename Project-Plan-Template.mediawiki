@@ -12,6 +12,35 @@
 === Main Stakeholders ===
 === Alignment with NF Objectives/Strategy * ===
 === Roles and Responsibilities * ===
+=== நடிபங்குகளும் பொறுப்புக்களும் * ===
+{| border="1" cellpadding="5" cellspacing="0" width="100%"
+|-
+| style="background:silver;" width="33%" | நடிபங்கு/Role
+| style="background:silver;" width="33%" | பொறுப்பு/Responsibility 
+| style="background:silver;" width="33%" | அறிக்கையிடல்/Reporting
+|-
+| Staff Coordinator - 
+| அறிக்கையிடல்
+| RB/வழிகாட்டுநர் சபை
+|-
+| Project Manager/Coordinator - 
+| செயற்திட்டத்தை நிறைவேற்றல், மேலாண்மைச் செய்தல், 
+| Staff Coordinator/to RB if required
+|-
+| Project Designer/Investigator - 
+| Project Documentation, Design, Evaluation
+| RB/வழிகாட்டுநர் சபை
+|-
+| Project Oversight - RB/வழிகாட்டுநர் சபை
+| Project Documentation, Design, Evaluation
+| 
+|-
+| Subject Matter Experts - Shrinivasan T, Sundar Lakshmanan
+| Provide input/support with regards to Tamil OCR tooling
+| 
+|}
+
+
 == Scope and Activities ==
 === End Definition of the Project ===
 == KPIs, Reporting and Communications * ==
