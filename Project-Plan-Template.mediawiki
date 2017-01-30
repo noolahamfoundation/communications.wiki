@@ -34,8 +34,8 @@
 | Project Documentation, Design, Evaluation
 | 
 |-
-| Subject Matter Experts - Shrinivasan T, Sundar Lakshmanan
-| Provide input/support with regards to Tamil OCR tooling
+| Subject Matter Experts - 
+| Provide input/support with regards to a specific domain area
 | 
 |}
 
